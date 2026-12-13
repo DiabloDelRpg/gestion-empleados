@@ -57,13 +57,12 @@ const redondo = 'inline-flex h-8 w-8 cursor-pointer items-center justify-center 
         {{ mensaje }}
       </p>
 
-      <div class="mt-10 mb-2 flex items-end justify-between">
-        <h1 class="text-lg font-bold">{{ filtros.eliminados ? 'Empleados deshabilitados' : 'Empleados' }}</h1>
-<Link :href="filtros.eliminados ? '/empleados' : '/empleados?eliminados=1'"
-  class="cursor-pointer rounded bg-[#0070bb] px-5 py-2 font-medium text-white hover:bg-[#005f9e]">
-  {{ filtros.eliminados ? 'Ver activos' : 'Ver deshabilitados' }}
-</Link>
-      </div>
+      <div class="mt-10 mb-2 flex items-end justify-end">
+  <Link :href="filtros.eliminados ? '/empleados' : '/empleados?eliminados=1'"
+    class="cursor-pointer rounded bg-[#0070bb] px-5 py-2 font-medium text-white hover:bg-[#005f9e]">
+    {{ filtros.eliminados ? 'Ver activos' : 'Ver deshabilitados' }}
+  </Link>
+</div>
 
       <div class="overflow-x-auto rounded-lg border border-slate-200">
         <table class="w-full text-left">
