@@ -1,3 +1,4 @@
+## Comandos 
 composer install
 npm install
 cp .env.example .env    # en CMD: copy .env.example .env
