@@ -1,11 +1,11 @@
 ## Comandos 
-composer install,
-npm install,
-cp .env.example .env    # en CMD: copy .env.example .env,
-php artisan key:generate,
-php artisan migrate --seed,
-php artisan storage:link,
-composer run dev
+- composer install,
+- npm install,
+- cp .env.example .env    # en CMD: copy .env.example .env,
+- php artisan key:generate,
+- php artisan migrate --seed,
+- php artisan storage:link,
+- composer run dev
 
 ## Notas
 - No incluye login, ya que el ejercicio no lo requiere.
